@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Página con Video y Texto Editable</title>
+<style>
+  :root{
+    --ultramar:#120A8F; /* Azul ultramar */
+  }
+  body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f7f8fb;
+    color:#111;
+    display:flex;
+    justify-content:center;
+    padding:24px;
+  }
+  .wrap{
+    width: min(1400px, 100%);
+  }
+  .titulo{
+    text-align:center;
+    font-weight:bold;  
+    font-size:30px;    
+    margin:12px 0 18px 0;
+  }
+  .video-shell{
+    display:flex;
+    justify-content:center;
+  }
+  .frame{
+    width:1280px;
+    height:720px;
+    border:10px solid var(--ultramar);
+    border-radius:16px;
+    background:#000;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+  }
+  .frame iframe{
+    width:100%;
+    height:100%;
+    border:0;
+    display:block;
+  }
+  .parrafo{
+    text-align:center;
+    margin-top:1em;
+    font-size:25px;
+    color:var(--ultramar);
+    line-height:0.1;
+    padding:0 16px;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- Título -->
+    <div class="titulo">EL CALENDARIO - LOS DIAS DE LA SEMANA / THE CALENDAR - THE DAYS OF THE WEEK</div>
+
+    <!-- Video (URL editable internamente en el código) -->
+    <div class="video-shell">
+      <div class="frame">
+        <iframe 
+          src="https://player.vimeo.com/video/1114494892"
+"  
+" 
+          title="Reproductor de video" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+
+    <!-- Párrafo -->
+    <div class="parrafo">
+      Aprende los días de la semna in Español / Learn the days of the week in Spanish
+    </div>
+  </div>
+</body>
+</html>
